@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Blueprint AI Assistant",
+	"Description": "Convert UE5 Blueprint graphs into LLM-friendly text and chat with an AI (OpenAI-compatible) directly inside the editor.",
+	"Category": "Editor",
+	"CreatedBy": "Blueprint AI Assistant",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"EnabledByDefault": true,
+	"Modules": [
+		{
+			"Name": "BlueprintAIAssistantEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
